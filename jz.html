@@ -91,6 +91,12 @@ footer{margin-top:24px;text-align:center;font-size:.85em;color:#7b877f}
 <footer>
 <p>这款工具是第三方开源项目（AGPL-3.0），并非理想阁开发。本文为理想阁整理的介绍。</p>
 <p><a href="https://www.li325.com/">理想阁 li325.com</a></p>
+<p>当前时间：<span id="now">加载中</span>（北京时间）</p>
+<p>Copyright © 2024-2026 www.li325.com 理想阁 版权所有</p>
+<script>
+function tick(){document.getElementById('now').textContent=new Date().toLocaleString('zh-CN',{timeZone:'Asia/Shanghai',hour12:false})}
+tick();setInterval(tick,1000);
+</script>
 </footer>
 </body>
 </html>
