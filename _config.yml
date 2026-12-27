@@ -1,0 +1,9 @@
+url: "https://davischenyu.github.io"
+baseurl: "/li325-resource-guide"
+plugins:
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: "googlece4e1be70930f087.html"
+    values:
+      sitemap: false
